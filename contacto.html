@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Contigo - Contacto</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="estilos.css">
+<link rel="shortcut icon" href="imagenes/Logo.jpg" type="image/x-icon">
+
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <span class="brand-mark d-inline-flex align-items-center justify-content-center rounded-3">
+        <i class="bi bi-chat-heart-fill"></i>
+      </span>
+      <span class="fw-semibold">Contigo</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Más</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item " href="blog.html">Blog</a></li>
+            <li><a class="dropdown-item " href="noticias.html">Noticias</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<main class="flex-grow-1">
+  <div class="container my-5">
+    <div class="text-center mb-4">
+      <h1 class="display-6 section-title">Contacto</h1>
+      <p class="text-secondary mb-0">¿Tienes una duda? Escríbenos y te respondemos lo antes posible.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-lg-5">
+        <div class="bg-white rounded-4 shadow-soft p-4 h-100">
+          <h2 class="h5 mb-3">Información</h2>
+
+          <div class="d-flex gap-3 align-items-start mb-3">
+            <div class="text-primary fs-3"><i class="bi bi-geo-alt"></i></div>
+            <div>
+              <p class="mb-1 fw-semibold">Ubicación</p>
+              <p class="mb-0 text-secondary">Miraflores, Lima — Perú</p>
+            </div>
+          </div>
+
+          <div class="d-flex gap-3 align-items-start mb-3">
+            <div class="text-primary fs-3"><i class="bi bi-envelope"></i></div>
+            <div>
+              <p class="mb-1 fw-semibold">Correo</p>
+              <p class="mb-0 text-secondary">contacto@contigo.pe</p>
+            </div>
+          </div>
+
+          <div class="d-flex gap-3 align-items-start">
+            <div class="text-primary fs-3">
+              <i class="bi bi-telephone"
+                data-bs-toggle="popover"
+                data-bs-title="Atención"
+                data-bs-content="Lun a Sáb: 9:00 a 18:00"
+                data-bs-trigger="hover focus"></i>
+            </div>
+            <div>
+              <p class="mb-1 fw-semibold">Teléfono</p>
+              <p class="mb-0 text-secondary">(+51) 999 999 999</p>
+              <small class="text-secondary">Pasa el cursor por el ícono (Popover).</small>
+            </div>
+          </div>
+
+          <hr class="my-4">
+
+          <h3 class="h6 text-secondary mb-2">Horarios (Table)</h3>
+          <div class="table-responsive">
+            <table class="table table-striped align-middle mb-0">
+              <thead class="table-primary">
+                <tr>
+                  <th>Día</th>
+                  <th>Horario</th>
+                  <th>Canal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Lunes a Viernes</td>
+                  <td>09:00 - 18:00</td>
+                  <td><span class="badge bg-success">Chat</span></td>
+                </tr>
+                <tr>
+                  <td>Sábado</td>
+                  <td>10:00 - 14:00</td>
+                  <td><span class="badge bg-warning text-dark">Correo</span></td>
+                </tr>
+                <tr>
+                  <td>Domingo</td>
+                  <td>—</td>
+                  <td><span class="badge bg-secondary">No disponible</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="bg-white rounded-4 shadow-soft p-4">
+          <h2 class="h5 mb-3">Envíanos un mensaje (Form)</h2>
+
+          <form>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Nombres</label>
+                <input type="text" class="form-control" placeholder="Ej. Víctor" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Correo</label>
+                <input type="email" class="form-control" placeholder="Ej. victor@mail.com" required>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Motivo</label>
+                <select class="form-select">
+                  <option>Información de planes</option>
+                  <option>Soporte técnico</option>
+                  <option>Alianzas</option>
+                </select>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Mensaje</label>
+                <textarea class="form-control" rows="4" placeholder="Cuéntanos en qué te ayudamos..." required></textarea>
+              </div>
+
+              <div class="col-12 d-flex flex-wrap gap-2">
+                <button type="button" class="btn btn-primary"
+                        data-bs-toggle="modal" data-bs-target="#modalExito">
+                  <i class="bi bi-send me-2"></i>Enviar mensaje
+                </button>
+                <button type="reset" class="btn btn-outline-secondary" data-bs-toggle="tooltip" title="Limpia el formulario">
+                  <i class="bi bi-eraser me-2"></i>Limpiar
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <hr class="my-4">
+
+          <h3 class="h6 text-secondary mb-2">Mapa (Google)</h3>
+          <iframe class="map-embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.7205056563233!2d-77.0332049!3d-12.1210037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c83b9f0d5d25%3A0x8c6d2cf4f0af3f4c!2sMiraflores%2C%20Lima!5e0!3m2!1ses-419!2spe!4v1730000000000">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalExito" tabindex="-1" aria-labelledby="modalExitoLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-white">
+          <h1 class="modal-title fs-5" id="modalExitoLabel"><i class="bi bi-check-circle me-2"></i>¡Listo!</h1>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          Tu mensaje ha sido enviado. En horarios de atención solemos responder el mismo día.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer bg-dark text-white mt-auto">
+  <div class="container py-4">
+    <div class="row g-3 align-items-center">
+      <div class="col-md-6">
+        <p class="h5 mb-1">Contigo &copy; 2025-II</p>
+        <p class="mb-0 text-white-50 small">Contigo — Acompañamiento emocional</p>
+      </div>
+      <div class="col-md-6">
+        <ul class="social m-0 p-0 d-flex justify-content-md-end gap-3">
+          <li>
+            <a class="text-white" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Instagram" aria-label="Instagram">
+              <i class="bi bi-instagram fs-4"></i>
+            </a>
+          </li>
+          <li>
+            <a class="text-white" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="YouTube" aria-label="YouTube">
+              <i class="bi bi-youtube fs-4"></i>
+            </a>
+          </li>
+          <li>
+            <a class="text-white" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="TikTok" aria-label="TikTok">
+              <i class="bi bi-tiktok fs-4"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+  [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el));
+
+  const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]');
+  [...popoverTriggerList].map(el => new bootstrap.Popover(el));
+
+  const spyEl = document.querySelector('[data-bs-spy="scroll"]');
+  if (spyEl) {
+    new bootstrap.ScrollSpy(spyEl, { target: '#menuScrollspy' });
+  }
+</script>
+
+</body>
+</html>

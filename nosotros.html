@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Contigo - Nosotros</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="estilos.css">
+<link rel="shortcut icon" href="imagenes/Logo.jpg" type="image/x-icon">
+
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <span class="brand-mark d-inline-flex align-items-center justify-content-center rounded-3">
+        <i class="bi bi-chat-heart-fill"></i>
+      </span>
+      <span class="fw-semibold">Contigo</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Más</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item " href="blog.html">Blog</a></li>
+            <li><a class="dropdown-item " href="noticias.html">Noticias</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<main class="flex-grow-1">
+  <div class="container my-5">
+    <div class="text-center mb-4">
+      <h1 class="display-6 section-title">Sobre Contigo</h1>
+      <p class="text-secondary mb-0">Quiénes somos, cómo trabajamos y qué buscamos mejorar.</p>
+    </div>
+
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-4">
+        <div class="bg-white rounded-4 shadow-soft p-3">
+          <h2 class="h6 mb-3 text-secondary">Navegación rápida</h2>
+          <div id="menuScrollspy" class="list-group">
+            <a class="list-group-item list-group-item-action" href="#historia">Historia</a>
+            <a class="list-group-item list-group-item-action" href="#mision">Misión</a>
+            <a class="list-group-item list-group-item-action" href="#enfoque">Enfoque</a>
+          </div>
+
+          <hr class="my-4">
+
+          <p class="mb-2 fw-semibold">Más información</p>
+          <a class="btn btn-outline-primary w-100" data-bs-toggle="collapse" href="#collapseDetalle" role="button" aria-expanded="false" aria-controls="collapseDetalle">
+            <i class="bi bi-info-circle me-2"></i>Ver detalle
+          </a>
+          <div class="collapse mt-3" id="collapseDetalle">
+            <div class="p-3 border rounded-3 bg-light">
+              En <strong>Contigo</strong> puedes ver detalles sin recargar la página: horarios de atención, privacidad y cómo funcionan las sesiones.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-8">
+        <div class="scrollspy-box p-4 rounded-4 shadow-soft"
+            data-bs-spy="scroll"
+            data-bs-target="#menuScrollspy"
+            data-bs-smooth-scroll="true"
+            tabindex="0">
+          <h3 id="historia" class="pt-2">Historia</h3>
+          <p class="text-secondary">Contigo nace como una propuesta digital para hacer más accesible el bienestar emocional: conversaciones anónimas, ejercicios cortos y recursos prácticos.</p>
+          <p class="text-secondary">La idea es simple: herramientas claras, una interfaz ligera y una experiencia que funcione bien en móvil.</p>
+
+          <h3 id="mision" class="pt-2 mt-4">Misión</h3>
+          <p class="text-secondary">Brindar acompañamiento emocional y contenidos útiles de forma responsable, con un enfoque humano y respetuoso.</p>
+
+          <h3 id="enfoque" class="pt-2 mt-4">Enfoque</h3>
+          <p class="text-secondary">Mobile-first, accesibilidad, mensajes claros, y una estética limpia que no distraiga del objetivo principal: ayudar.</p>
+          <p class="text-secondary mb-0">Además, la plataforma promueve hábitos como respiración guiada, diario de gratitud y audios de relajación.</p>
+        </div>
+      </div>
+    </div>
+
+    <hr class="my-5">
+
+    <h2 class="h4 section-title mb-3">Preguntas frecuentes</h2>
+    <div class="accordion" id="accordionFAQ">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            ¿La atención es anónima?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="faqOne" data-bs-parent="#accordionFAQ">
+          <div class="accordion-body">
+            Sí. La idea es que el usuario pueda conversar con tranquilidad. La plataforma prioriza privacidad y seguridad.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            ¿Qué incluye un plan?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="faqTwo" data-bs-parent="#accordionFAQ">
+          <div class="accordion-body">
+            Acceso a chats, ejercicios de respiración, diarios y audios. El contenido está organizado por objetivos (estrés, sueño, enfoque).
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            ¿Funciona en celular?
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="faqThree" data-bs-parent="#accordionFAQ">
+          <div class="accordion-body">
+            Sí, el sitio está construido con <strong>Bootstrap 5</strong> y pensado para una experiencia responsiva.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer bg-dark text-white mt-auto">
+  <div class="container py-4">
+    <div class="row g-3 align-items-center">
+      <div class="col-md-6">
+        <p class="h5 mb-1">Contigo &copy; 2025-II</p>
+        <p class="mb-0 text-white-50 small">Contigo — Acompañamiento emocional</p>
+      </div>
+      <div class="col-md-6">
+        <ul class="social m-0 p-0 d-flex justify-content-md-end gap-3">
+          <li>
+            <a class="text-white" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Instagram" aria-label="Instagram">
+              <i class="bi bi-instagram fs-4"></i>
+            </a>
+          </li>
+          <li>
+            <a class="text-white" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="YouTube" aria-label="YouTube">
+              <i class="bi bi-youtube fs-4"></i>
+            </a>
+          </li>
+          <li>
+            <a class="text-white" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="TikTok" aria-label="TikTok">
+              <i class="bi bi-tiktok fs-4"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+  [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el));
+
+  const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]');
+  [...popoverTriggerList].map(el => new bootstrap.Popover(el));
+
+  const spyEl = document.querySelector('[data-bs-spy="scroll"]');
+  if (spyEl) {
+    new bootstrap.ScrollSpy(spyEl, { target: '#menuScrollspy' });
+  }
+</script>
+
+</body>
+</html>
